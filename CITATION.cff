@@ -3,10 +3,11 @@ message: "If you use this software, please cite it as below."
 type: software
 title: "NS-XGB: XGBoost with neighbour fraud scores as features"
 version: 1.0.0
+doi: 10.5281/zenodo.25327644
 license: Apache-2.0
 authors:
-  - given-names: Talal
-    alias: talal2ali
+  - family-names: Abdullah
+    given-names: Talal Ali Ahmed
 repository-code: "https://github.com/talal2ali/ns-xgb"
 keywords:
   - fraud detection

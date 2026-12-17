@@ -1,5 +1,7 @@
 # NS-XGB
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25327644.svg)](https://doi.org/10.5281/zenodo.25327644)
+
 NS-XGB is a two-stage XGBoost model for fraud detection in transaction data. The first stage scores transactions. The
 second stage classifies each transaction from its own features and a summary of the first-stage scores of its neighbours,
 which are recent earlier transactions that share an entity such as a card or a merchant.
@@ -127,7 +129,19 @@ score.
 
 ## Citation
 
-See [CITATION.cff](CITATION.cff).
+If you use this code, please cite it:
+
+```bibtex
+@software{abdullah_nsxgb,
+  author    = {Abdullah, Talal Ali Ahmed},
+  title     = {{NS-XGB}: {XGBoost} with neighbour fraud scores as features},
+  year      = {2026},
+  version   = {1.0.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25327644},
+  url       = {https://doi.org/10.5281/zenodo.25327644}
+}
+```
 
 ## Licence
 
